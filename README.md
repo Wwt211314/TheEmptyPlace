@@ -6,7 +6,7 @@
 
 ## 部署到 InfinityFree
 
-网站需要带有 PDO MySQL、mbstring 和会话支持的 PHP 8，以及 MySQL 或 MariaDB。GitHub 私有仓库保存源码。线上网站使用独立的 PHP 主机和数据库。
+网站需要带有 PDO MySQL、mbstring 和会话支持的 PHP 8，以及 MySQL 或 MariaDB。GitHub 公开仓库保存源码和示例数据。线上网站使用独立的 PHP 主机和数据库。
 
 1. 在主机面板中创建空数据库，记下完整库名、数据库主机名和用户名。在该库的 phpMyAdmin 中仅首次导入 [database.sql](database.sql)。脚本创建 7 张表、3 个主题、4 篇公开示例和 1 条补记。两个虚构作者的登录已停用。
 2. 将 [public](public/) 内的文件连同 `.htaccess` 上传至站点的 `htdocs`。入口应为 `htdocs/index.php`。仓库根目录、SQL 文件、压缩包和测试脚本都应留在网页目录之外。
