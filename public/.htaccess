@@ -2,3 +2,9 @@ DirectoryIndex index.php
 RewriteEngine On
 RewriteRule ^(config|include)(/|$) - [F,L,NC]
 RewriteRule (^|/)\. - [F,L]
+
+# InfinityFree terminates TLS at its proxy. Leave localhost unchanged.
+RewriteCond %{HTTP_HOST} ^(www\.)?theemptyplace\.infinityfreeapp\.com(:[0-9]+)?$ [NC]
+RewriteCond %{HTTPS} !^on$ [NC]
+RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+RewriteRule ^ https://theemptyplace.infinityfreeapp.com%{REQUEST_URI} [R=301,L]
