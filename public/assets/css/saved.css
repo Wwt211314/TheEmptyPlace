@@ -1,0 +1,9 @@
+
+#saved-table .ops {
+  gap: 3px;
+}
+#saved-table .ops .link {
+  font-size: 13.5px;
+  text-underline-offset: 3px;
+  padding: 2px 0;
+}

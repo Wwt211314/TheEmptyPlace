@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 66" role="img" aria-label="The Empty Place · 空出来的位置">
+  <!-- The Empty Place · 横版标志组合（图形 + 字标） -->
+  <g transform="translate(2,6)">
+    <path d="M42 2 H2 V50 H42" fill="none" stroke="#252f2d" stroke-width="3" stroke-linecap="square"/>
+    <path d="M28 9 L41 4.5 V47 L28 51.5 Z" fill="#f8f7f1" stroke="#252f2d" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <text x="62" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="bold" letter-spacing="-0.5" fill="#252f2d">The Empty Place</text>
+  <text x="63" y="54" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="13" fill="#5d6761">空出来的位置<tspan fill="#8d472e">。</tspan>参与式记忆档案</text>
+</svg>

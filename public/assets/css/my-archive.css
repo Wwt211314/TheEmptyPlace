@@ -1,0 +1,37 @@
+
+/* ---- 1. 状态标签 ---- */
+.tag.v-in_review {
+  color: #7a5a1e;
+  background: #f4edd8;
+  border-color: #dfd2a8;
+}
+/* ---- 2. 表格单元格 ---- */
+table.board .cell-tag {
+  padding: 20px 10px 14px 0;
+}
+table.board .num {
+  font-size: 13px;
+}
+/* ---- 表格单元格（原 common.css，归档页专属） ---- */
+table.board .thumb {
+  display: block;
+  width: 380px;
+  max-width: 100%;
+  height: 92px;
+  margin-top: 10px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+table.board .cell-tag {
+  padding: 20px 10px 14px 0;
+}
+table.board .num {
+  font-size: 13px;
+}
+/* ---- 缩略图窄屏（原 common.css） ---- */
+@media (max-width: 600px) {
+  table.board .thumb {
+    width: 220px;
+    height: 70px;
+  }
+}

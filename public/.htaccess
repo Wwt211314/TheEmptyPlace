@@ -1,0 +1,4 @@
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^(config|include)(/|$) - [F,L,NC]
+RewriteRule (^|/)\. - [F,L]

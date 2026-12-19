@@ -1,0 +1,13 @@
+
+.panel-box {
+  border: 1px solid var(--rule);
+  background: #fffefa;
+  padding: 20px 22px;
+}
+.panel-box + .panel-box {
+  margin-top: 18px;
+}
+.panel-box h3 {
+  margin-bottom: 12px;
+  font: 500 18px/1.4 var(--serif);
+}

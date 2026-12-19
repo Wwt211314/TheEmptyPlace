@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 52" role="img" aria-label="The Empty Place">
+  <!-- The Empty Place · 标志图形
+       右侧敞开的相框 + 斜切的门页：一个没有合上的"位置"。
+       由首页 .mark 图形正式化而来；颜色跟随 currentColor。 -->
+  <path d="M42 2 H2 V50 H42" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/>
+  <path d="M28 9 L41 4.5 V47 L28 51.5 Z" fill="#f8f7f1" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

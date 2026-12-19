@@ -1,0 +1,249 @@
+
+.write-head {
+  padding-top: 12px;
+  padding-bottom: 26px;
+}
+.write-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.96fr) minmax(0, 1fr);
+  gap: 44px;
+  align-items: start;
+}
+.write-side {
+  position: sticky;
+  top: 24px;
+}
+.form-h1 {
+  margin-top: 52px;
+  font: 500 28px/1.25 var(--serif);
+  letter-spacing: -.025em;
+}
+.form-h2 {
+  margin: 64px 0 28px;
+  font: 500 22px/1.3 var(--serif);
+  letter-spacing: -.015em;
+}
+.form-sub {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.fields2 {
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  gap: 32px;
+}
+.write-head h1 {
+  font-size: clamp(36px, 4.5vw, 64px);
+}
+/* 手风琴：三段记忆，写哪一段都可以 */
+.acc {
+  margin-top: 36px;
+}
+.acc-item {
+  border-bottom: 1px solid var(--rule);
+  background: transparent;
+}
+.acc-item + .acc-item {
+  margin-top: 8px;
+}
+.acc-item[open] {
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  overflow: hidden;
+}
+.acc-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+  cursor: pointer;
+  font: 500 22px/1.3 var(--serif);
+  letter-spacing: -.015em;
+  color: var(--ink);
+}
+.acc-item summary::-webkit-details-marker {
+  display: none;
+}
+.acc-item summary:hover {
+  background: var(--wash);
+}
+.acc-item[open] summary {
+  background: #ebebe0;
+}
+.acc-item summary .filled {
+  margin-left: auto;
+  font: 400 12px/1 system-ui, sans-serif;
+  color: var(--muted);
+}
+.acc-ico {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin-left: auto;
+}
+.acc-item summary .filled + .acc-ico {
+  margin-left: 10px;
+}
+.acc-ico::before,
+.acc-ico::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6.25px;
+  width: 14px;
+  height: 1.5px;
+  background: var(--ink);
+}
+.acc-ico::before {
+  rotate: 90deg;
+  transition: rotate .22s ease;
+}
+.acc-item[open] .acc-ico::before {
+  rotate: 0deg;
+}
+.acc-body {
+  padding: 14px 20px 18px;
+  background: #fbfaf6;
+}
+.acc-body textarea {
+  width: 100%;
+  min-height: 164px;
+  resize: vertical;
+  display: block;
+}
+/* 草稿侧栏卡 */
+.side-card {
+  background: var(--wash-2);
+  border-radius: 6px;
+  padding: 28px;
+}
+.side-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font: 500 24px/1.25 var(--serif);
+  letter-spacing: -.02em;
+}
+.side-card p {
+  margin: 12px 0 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #3d4642;
+}
+.side-card .btn-block + p {
+  margin-top: 0;
+}
+.side-card hr {
+  margin: 30px 0;
+  border: 0;
+  border-top: 1px solid #cfd0c1;
+}
+.side-card .btn-block + .btn-block {
+  margin-top: 10px;
+}
+.write-side > .link {
+  display: inline-block;
+  margin-top: 24px;
+}
+.share-panel {
+  margin: 0 0 14px;
+  padding: 16px;
+  border: 1px solid #cfd0c1;
+  border-radius: 4px;
+  background: rgba(255, 254, 250, .6);
+}
+.share-panel .radio-row {
+  flex-direction: column;
+  gap: 12px;
+}
+.share-panel .btn {
+  margin-top: 16px;
+}
+/* ---- 2. 写作页：复选框控制 “Review sharing options” 面板开合 ---- */
+#share {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+#share:focus-visible + .share-open {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.share-panel {
+  display: none;
+  margin-top: 12px;
+}
+#share:checked ~ .share-panel {
+  display: block;
+}
+#share:checked + .share-open {
+  display: none;
+}
+label.btn-ghost {
+  cursor: pointer;
+  display: inline-block;
+}
+/* ---- 返回链接（原 common.css） ---- */
+.back-link {
+  display: inline-block;
+  margin-top: 58px;
+  font-size: 14px;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* ---- 照片行（原 common.css） ---- */
+.photo-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+/* ---- 写作页响应式（原 common.css） ---- */
+@media (max-width: 900px) {
+  .write-grid,
+  .write-side,
+  .back-link {
+    grid-template-columns: 1fr;
+    position: static;
+    margin-top: 30px;
+  }
+}
+@media (max-width: 600px) {
+  .fields2 {
+    grid-template-columns: 1fr;
+}
+}
+/* ---- 块级按钮（原 common.css） ---- */
+.btn-block {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+/* ---- 大按钮（原 common.css） ---- */
+.btn-lg {
+  padding: 15px 20px;
+  font-size: 14px;
+}
+/* ---- 字段组（原 common.css） ---- */
+.fs {
+  border: 0;
+  padding: 0;
+  margin: 28px 0 0;
+  min-width: 0;
+}
+/* ---- 单选行（原 common.css） ---- */
+.radio-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 34px;
+}
+.write-main, .write-side { min-width: 0; }
+.photo-row input { max-width: 100%; }
+.share-panel .radio { margin-bottom: 14px; }
+.share-panel .fs { margin-top: 0; }
